@@ -130,7 +130,7 @@ This is not legal advice. Use the findings as input to your compliance process.
 ## Development
 
 ```bash
-git clone https://github.com/darkorphan/agentguard.git
+git clone https://github.com/fifthsuit/agentguard.git
 cd agentguard
 pip install -e .
 agentguard scan --all
@@ -140,4 +140,4 @@ agentguard scan --all
 
 MIT — use it however you want.
 
-Built by [Dark Orphan Research](https://darkorphan.com).
+Built by [FifthSuit](https://fifthsuit.com).

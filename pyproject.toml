@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [
-    { name = "Dark Orphan Research", email = "hello@darkorphan.com" },
+    { name = "FifthSuit", email = "hello@fifthsuit.com" },
 ]
 keywords = ["ai", "security", "agents", "docker", "compliance", "eu-ai-act", "llm", "scanning"]
 classifiers = [
@@ -32,8 +32,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://agentguard.dev"
-Repository = "https://github.com/darkorphan/agentguard"
-Issues = "https://github.com/darkorphan/agentguard/issues"
+Repository = "https://github.com/fifthsuit/agentguard"
+Issues = "https://github.com/fifthsuit/agentguard/issues"
 
 [project.scripts]
 agentguard = "agentguard.cli:main"
