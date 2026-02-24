@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentguard"
+version = "0.4.0"
+description = "Security scanner for AI agent deployments. Finds attack paths, scores risk, maps compliance gaps."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Dark Orphan Research", email = "hello@darkorphan.com" },
+]
+keywords = ["ai", "security", "agents", "docker", "compliance", "eu-ai-act", "llm", "scanning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://agentguard.dev"
+Repository = "https://github.com/darkorphan/agentguard"
+Issues = "https://github.com/darkorphan/agentguard/issues"
+
+[project.scripts]
+agentguard = "agentguard.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentguard"]
